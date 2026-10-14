@@ -1,10 +1,9 @@
-Mods
-
-    Mods Library:
+Mods Library:
         Your saved list of known mods.
         Add a mod by hand with its Mod ID and name.
         A Browse button picks a mod from the Workshop. It fills in the ID and the name, and Version stays empty, which means the latest.
-    Mods Enabled:
+    
+Mods Enabled:
         The mods written into the server config.
         Mods move between the two lists.
         The list is checked for valid Mod IDs.
