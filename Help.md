@@ -158,7 +158,7 @@ Mods Enabled works like a file list:
 | Keys | Result |
 |---|---|
 | **Click** | Selects just that mod |
-| **Ctrl + click** (Cmd on a Mac) | Adds that mod to the selection, or removes it if it is already selected. Use it to pick mods that are not next to each other. |
+| **Ctrl + click** | Adds that mod to the selection, or removes it if it is already selected. Use it to pick mods that are not next to each other. |
 | **Shift + click** | Selects every mod from the last one you clicked to this one. For example, click mod 1, then Shift + click mod 12 to select 1 to 12. |
 | **Ctrl + Shift + click** | Adds a range to what is already selected |
 
