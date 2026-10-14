@@ -9,8 +9,7 @@ Arsenal is built in Rust and uses open-source libraries (egui, eframe, serde, sy
 
 Copyright (c) 2026 Priglmeier
 
+<img width="1024" height="1045" alt="Arsenal_GUI_1_10142026" src="https://github.com/user-attachments/assets/b95bfcaa-cdb7-4ff5-859b-6ddca055a8cb" />
+
 
 Arsenal is an unofficial tool and is not affiliated with Bohemia Interactive. Use it at your own risk, and back up your server config and save data first.
-
-
-<img width="1024" height="1045" alt="Arsenal_GUI_1_10142026" src="https://github.com/user-attachments/assets/b95bfcaa-cdb7-4ff5-859b-6ddca055a8cb" />
