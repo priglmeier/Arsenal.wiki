@@ -103,8 +103,8 @@ The default layout puts **Metrics** and **Mods** at the top left (Mods is shown 
 Shows how busy the Arma server and the whole computer are, updated once a second.
 
 ```
-Arma Server   CPU% ##.##   RAM% ##.##
-System        CPU% ##.##   RAM% ##.##   RAM Free ## GB   Used ## GB   Total ## GB
+Arma Server   CPU% ##.##    RAM% ##.##    RAM Free --.--       Used ## GB    Total --.--
+System        CPU% ##.##    RAM% ##.##    RAM Free ## GB       Used ## GB    Total ## GB
 ```
 
 - The numbers change color with the load:
@@ -116,7 +116,7 @@ System        CPU% ##.##   RAM% ##.##   RAM Free ## GB   Used ## GB   Total ## G
 
 - The **Arma Server** row shows `--.--` when the server is not running.
 - CPU is shown as a share of the whole machine, like Task Manager. A server using one core of eight reads 12.5%.
-- Under the numbers, a gray note shows how much memory the server itself is using.
+- On the **Arma Server** row, **Used** is the memory the server itself is using. **RAM Free** and **Total** only apply to the whole system.
 
 ---
 
